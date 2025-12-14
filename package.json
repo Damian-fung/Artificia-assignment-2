@@ -1,0 +1,17 @@
+{
+  "name": "ai-assignment-2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "ensure-model": "node scripts/ensure_classifier_model.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "image-dataset": "^1.12.2-cpu"
+  }
+}

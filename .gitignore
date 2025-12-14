@@ -1,0 +1,14 @@
+db.sqlite3
+db.sqlite3-shm
+db.sqlite3-wal
+image_database.db
+downloaded
+dataset
+classified
+unclassified
+saved_models/base_model
+saved_models/classifier_model
+node_modules
+__pycache__
+package-lock.json
+*.zip
